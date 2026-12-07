@@ -1,0 +1,142 @@
+{
+  "year": 2025,
+  "nodes_analyzed": 1255,
+  "edges_analyzed": 14485,
+  "max_removal_fraction": 0.1,
+  "individual_removal_top_10": [
+    {
+      "airport": 10056,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9792828685258964,
+      "reachable_pair_fraction": 0.9605450905068664,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 19,
+      "largest_component_loss": 0.02071713147410359
+    },
+    {
+      "airport": 12633,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9864541832669322,
+      "reachable_pair_fraction": 0.9747871456192538,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 2,
+      "largest_component_loss": 0.013545816733067761
+    },
+    {
+      "airport": 11292,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9912350597609562,
+      "reachable_pair_fraction": 0.9841083154814411,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 11,
+      "largest_component_loss": 0.008764940239043839
+    },
+    {
+      "airport": 15167,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9928286852589642,
+      "reachable_pair_fraction": 0.9872764694875839,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 9,
+      "largest_component_loss": 0.007171314741035828
+    },
+    {
+      "airport": 12197,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9936254980079682,
+      "reachable_pair_fraction": 0.9888637286461456,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 7,
+      "largest_component_loss": 0.0063745019920318224
+    },
+    {
+      "airport": 10559,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9944223107569721,
+      "reachable_pair_fraction": 0.9904497149425112,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 7,
+      "largest_component_loss": 0.005577689243027928
+    },
+    {
+      "airport": 15618,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9944223107569721,
+      "reachable_pair_fraction": 0.9904497149425112,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 7,
+      "largest_component_loss": 0.005577689243027928
+    },
+    {
+      "airport": 13467,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9944223107569721,
+      "reachable_pair_fraction": 0.9904509878047073,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 6,
+      "largest_component_loss": 0.005577689243027928
+    },
+    {
+      "airport": 12127,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9944223107569721,
+      "reachable_pair_fraction": 0.9904509878047073,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 6,
+      "largest_component_loss": 0.005577689243027928
+    },
+    {
+      "airport": 13930,
+      "nodes_remaining": 1254,
+      "largest_component_fraction": 0.9952191235059761,
+      "reachable_pair_fraction": 0.992038246963269,
+      "global_efficiency": null,
+      "average_connected_path_length": null,
+      "components": 6,
+      "largest_component_loss": 0.004780876494023922
+    }
+  ],
+  "path_metric_candidates": [
+    10056,
+    12633,
+    11292,
+    15167,
+    12197,
+    10559,
+    15618,
+    13467,
+    12127,
+    13930,
+    11630,
+    10620,
+    12523,
+    15741,
+    13873,
+    10540,
+    10154,
+    13931,
+    11982,
+    11924,
+    11259,
+    12016,
+    14107,
+    11697,
+    14100
+  ],
+  "auc_largest_component": {
+    "dynamic_betweenness": 0.06165044999285726,
+    "dynamic_degree": 0.08548562721226646,
+    "random": 0.09406072919477469,
+    "static_betweenness": 0.07141537435913715,
+    "static_degree": 0.08700496817510833
+  }
+}

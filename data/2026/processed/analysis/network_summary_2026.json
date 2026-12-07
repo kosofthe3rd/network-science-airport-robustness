@@ -1,0 +1,18 @@
+{
+  "year": 2026,
+  "nodes_all_components": 1227,
+  "edges_all_components": 12882,
+  "components": 4,
+  "largest_component_nodes": 1221,
+  "largest_component_edges": 12879,
+  "largest_component_fraction": 0.9951100244498777,
+  "community_method": "louvain",
+  "communities": 15,
+  "modularity": 0.32035187673273846,
+  "leiden_status": "not installed; optional sensitivity analysis",
+  "centrality_correlations": {
+    "degree_strength": 0.8097905929212786,
+    "degree_betweenness": 0.8647716896956719,
+    "strength_betweenness": 0.6527092635495036
+  }
+}

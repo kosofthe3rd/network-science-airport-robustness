@@ -1,0 +1,9 @@
+{
+  "input_rows": 458768,
+  "retained_rows": 381719,
+  "removed_rows": 77049,
+  "nodes": 1268,
+  "edges": 14492,
+  "total_departures": 8428693.0,
+  "total_passengers": 848502543.0
+}

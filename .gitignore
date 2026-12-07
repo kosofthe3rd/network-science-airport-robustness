@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+tmp/
+
+# Large source downloads are documented in data/README.md.
+data/2025/T_T100D_SEGMENT_ALL_CARRIER_2025.csv
+data/2026/T_T100D_SEGMENT_ALL_CARRIER_2026.csv
+
+# Contains personal proposal information.
+Network_Science.pdf

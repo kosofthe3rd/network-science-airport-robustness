@@ -1,0 +1,10 @@
+{
+  "year": 2026,
+  "nodes": 1227,
+  "edges": 12882,
+  "components": 4,
+  "largest_component_nodes": 1221,
+  "largest_component_edges": 12879,
+  "weight": "performed departures",
+  "passenger_attribute": "aggregated passengers"
+}
